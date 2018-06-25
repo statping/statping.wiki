@@ -1,0 +1,1 @@
+Statup is a great Status Page that can be deployed with 0 effort.
