@@ -1,3 +1,5 @@
-<p align="center">
+Docker: `hunterlong/statup`
+
 AMI Image: `ami-7be8a103`
-</p>
+
+![GitHub release](https://img.shields.io/github/release/hunterlong/statup.svg)
