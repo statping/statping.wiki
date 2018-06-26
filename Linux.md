@@ -6,7 +6,7 @@ statup version
 ```
 
 ## Systemd Service
-Setting up a systemd service is a great way to make sure your Statup server will automatically reboot when needed. You can use the file below for your service.
+Setting up a systemd service is a great way to make sure your Statup server will automatically reboot when needed. You can use the file below for your service. You should have Statup already installed by this step.
 ###### /etc/systemd/system/statup.service
 ```
 [Unit]
