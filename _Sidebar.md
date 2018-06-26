@@ -1,7 +1,5 @@
 # Overview
 
-[[About Statup]]
-
 [[Features]]
 
 [[Types of Monitoring]]
