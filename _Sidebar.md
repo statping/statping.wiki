@@ -4,6 +4,8 @@
 
 [[Features]]
 
+[[Types of Monitoring]]
+
 # Installation
 
 [[AWS EC2]]
