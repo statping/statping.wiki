@@ -10,7 +10,7 @@
 
 [[Docker]]
 
-[[Mac OSX]]
+[[Mac]]
 
 [[Linux]]
 
