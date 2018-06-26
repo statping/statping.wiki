@@ -16,6 +16,14 @@
 
 [[Windows]]
 
+# Extras
+
+[[Statup Plugins]]
+
+[[Static HTML Exporter]]
+
+[[Prometheus Exporter]]
+
 # Badges
 
 Docker: `hunterlong/statup`
