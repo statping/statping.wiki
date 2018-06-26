@@ -31,3 +31,5 @@ AMI Image: `ami-7be8a103`
 ![Github Releases](https://img.shields.io/github/downloads/hunterlong/statup/latest/total.svg)
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/hunterlong/statup)](https://goreportcard.com/report/github.com/hunterlong/statup)
+
+[[Deployment]]
