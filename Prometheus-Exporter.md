@@ -1,4 +1,3 @@
-# Prometheus Exporter
 Statup includes a prometheus exporter so you can have even more monitoring power with your services. The prometheus exporter can be seen on `/metrics`, simply create another exporter in your prometheus config.
 
 ```yaml
