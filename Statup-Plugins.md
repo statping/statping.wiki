@@ -7,7 +7,7 @@ go get github.com/hunterlong/statup/plugin
 Start off with the [Example Statup Plugin](https://github.com/hunterlong/statup_plugin) that includes all the interfaces and some custom options for you to expand on. You can include any type of function in your own plugin!
 
 <p align="center">
-<img width="75%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statupplugin.png">
+<img width="85%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statupplugin.png">
 </p>
 
 ## Building Plugins
