@@ -1,5 +1,5 @@
 <p align="center">
-<img width="70%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statuptokenbalance.gif">
+<img width="70%" src="https://img.cjx.io/statuptokenbalance.gif">
 </p>
 
 # Statup - Status Page
@@ -15,9 +15,9 @@ Statup is a very lightweight application and is available for Linux, Mac, and Wi
 This Status Page generator allows you to use MySQL, Postgres, or SQLite. 
 
 <p align="center">
-<img width="100" src="https://s3-us-west-2.amazonaws.com/gitimgs/postgres.png">             
-<img width="100" src="https://s3-us-west-2.amazonaws.com/gitimgs/mysql.png">
-<img width="100" src="https://s3-us-west-2.amazonaws.com/gitimgs/sqlite.png">
+<img width="100" src="https://img.cjx.io/postgres.png">             
+<img width="100" src="https://img.cjx.io/mysql.png">
+<img width="100" src="https://img.cjx.io/sqlite.png">
 </p>
 
 ## No Requirements
