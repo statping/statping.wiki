@@ -30,7 +30,7 @@ Statup includes a couple tools to help you on your Plugin journey, you can use `
 statup test plugins
 ```
 <p align="center">
-<img width="75%" src="https://img.cjx.io/statupplugintester.gif">
+<img width="85%" src="https://img.cjx.io/statupplugintester.gif">
 </p>
 
 Your plugin should be able to parse and receive events before distributing it. The test tools creates a temporary database (SQLite) that your plugin can interact with. Statup uses [upper.io/db.v3](https://upper.io/db.v3) for database interactions. The database is passed to your plugin `OnLoad(db sqlbuilder.Database)`, so you can use the `db` variable passed here.
