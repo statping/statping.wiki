@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://s3-us-west-2.amazonaws.com/gitimgs/statupimgcov.png">
+<img width="70%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statuptokenbalance.gif">
 </p>
 
 # Statup - Status Page
