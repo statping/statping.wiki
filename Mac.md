@@ -6,7 +6,7 @@ brew install statup
 ```
 
 <p align="center">
-<img width="80%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statupbrewinstall.gif">
+<img width="80%" src="https://img.cjx.io/statupbrewinstall.gif">
 </p>
 
 If you don't have brew, then you can install it with this command below:
