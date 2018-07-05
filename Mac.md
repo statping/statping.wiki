@@ -1,6 +1,5 @@
 # Installing on Mac
-Statup includes an easy to use homebrew formula to quick get your Status Page up and running locally.
-
+Statup includes an easy to use [https://github.com/hunterlong/homebrew-statup](Homebrew Formula) to quick get your Status Page up and running locally. Statup on brew is automatically generated for each new release to master. Install with the commands below,
 ```bash
 brew tap hunterlong/statup
 brew install statup
