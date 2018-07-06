@@ -20,6 +20,8 @@
 
 [[Statup Plugins]]
 
+[[Config with .env File]]
+
 [[Static HTML Exporter]]
 
 [[Prometheus Exporter]]
