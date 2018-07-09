@@ -28,7 +28,7 @@ Whether you're a Docker fan-boy or a AWS EC2 master, Statup gives you multiple o
 Running on an EC2 server might be the most cost effective way to host your own Statup Status Page. The server runs on the smallest EC2 instance (t2.nano) AWS has to offer, which only costs around $4.60 USD a month for your dedicated Status Page.
 Want to run it on your own Docker server? Awesome! Statup has multiple docker-compose.yml files to work with. Statup can automatically create a SSL Certification for your status page.
 
-## Email Nofitications
+## Email Notifications
 Statup includes email notification via SMTP if your services go offline. 
 
 ## User Created Plugins
