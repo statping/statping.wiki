@@ -4,6 +4,8 @@
 
 [[Types of Monitoring]]
 
+[[Notifiers]]
+
 # Installation
 
 [[AWS EC2]]
