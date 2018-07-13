@@ -26,6 +26,8 @@
 
 [[Prometheus Exporter]]
 
+[Grafana Dashboard](https://grafana.com/dashboards/6950)
+
 # Badges
 
 Docker: `hunterlong/statup`
