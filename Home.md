@@ -1,5 +1,5 @@
 <p align="center">
-<img width="80%" src="https://assets.statup.io/statup-words.png">
+<img width="70%" src="https://assets.statup.io/statup-words.png">
 <img width="70%" src="https://img.cjx.io/statuptokenbalance.gif">
 </p>
 
