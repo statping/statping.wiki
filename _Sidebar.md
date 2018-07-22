@@ -6,6 +6,8 @@
 
 [[Notifiers]]
 
+[[Testing]]
+
 # Installation
 
 [[AWS EC2]]
