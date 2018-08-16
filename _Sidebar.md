@@ -8,6 +8,8 @@
 
 [[Testing]]
 
+[[Contributing]]
+
 # Installation
 
 [[AWS EC2]]
