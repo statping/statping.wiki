@@ -54,6 +54,9 @@ Once you've tested and built locally, you can compile Statup for all available o
 make build-all
 ```
 
+# What Now
+Everything tested, compiled and worked out!? Awesome! 💃 You can now commit your changes, and submit a Pull Request with the features/bugs you added or removed.
+
 
 
 
