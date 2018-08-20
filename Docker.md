@@ -10,7 +10,7 @@ If you want to run Statup that was build from the source, use the `dev` Docker i
 docker run -it -p 8080:8080 hunterlong/statup:dev
 ```
 
-# Cypres Testing Docker Image
+# Cypress Testing Docker Image
 This Docker image will pull the latest version of Statup and test the web interface with [Cypress](https://www.cypress.io/).
 ```bash
 docker run -it -p 8080:8080 hunterlong/statup:cypress
