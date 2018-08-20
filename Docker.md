@@ -11,6 +11,7 @@ docker run -it -p 8080:8080 hunterlong/statup:dev
 ```
 
 # Cypres Testing Docker Image
+This Docker image will pull the latest version of Statup and test the web interface with [Cypress](https://www.cypress.io/).
 ```bash
 docker run -it -p 8080:8080 hunterlong/statup:cypress
 ```
