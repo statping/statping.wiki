@@ -1,8 +1,15 @@
-# Install on Docker
-This Docker image uses Alpine Linux to keep it ultra small. 
+# Latest Docker Image
+The `latest` Docker image uses Alpine Linux to keep it ultra small. 
 ```bash
 docker run -it -p 8080:8080 hunterlong/statup
 ```
+
+# Development Docker Image
+If you want to run Statup that was build from the source, use the `dev` Docker image.
+```bash
+docker run -it -p 8080:8080 hunterlong/statup:dev
+```
+
 #### Or use Docker Compose
 This Docker Compose file inlcudes NGINX, Postgres, and Statup.
 
