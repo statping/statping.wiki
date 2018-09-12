@@ -6,6 +6,8 @@
 
 [[Notifiers]]
 
+[[API]]
+
 [[Testing]]
 
 [[Contributing]]
