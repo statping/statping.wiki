@@ -6,7 +6,7 @@ Statup includes multiple Notifiers to alert you when your services are offline. 
 - Must create and add your notifier variable in `init()`
 - Should have a form for user to input their variables/keys. `Form: []notifier.NotificationForm`
 
-## Notification Interface
+## Notifier Interface
 Statup has the `Notifier` interface which you'll need to include in your notifier. Below is the current interface.
 ```go
 // Notifier interface is required to create a new Notifier
@@ -32,3 +32,14 @@ type BasicEvents interface {
 	OnFailure(*types.Service, *types.Failure)
 }
 ```
+
+## Notifier Form
+Include a form with your notifier so other users can save API keys, username, passwords, and other values. 
+
+#### Accepted DbField Values
+- `host` used for a URL or API endpoint
+- `host` used for a URL or API endpoint
+- `host` used for a URL or API endpoint
+- `host` used for a URL or API endpoint
+- `host` used for a URL or API endpoint
+- `host` used for a URL or API endpoint
