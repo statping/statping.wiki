@@ -2,6 +2,11 @@ Statup includes a RESTFUL API so you can view, update, and edit your services wi
 
 ## Main Route `/api`
 
-# `/api/services` Route
+## All Services `/api/services`
 
-# `/api/services/{id}` Route
+## Single Service `/api/services/{id}`
+
+## All Users `/api/users`
+
+## Single User `/api/users/{id}`
+
