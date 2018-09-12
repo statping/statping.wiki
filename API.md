@@ -163,6 +163,15 @@ Response:
 }
 ```
 
+# Object Response
+```json
+{
+    "type": "service",
+    "id": 19,
+    "method": "delete",
+    "status": "success"
+}
+```
 
 # Main API Response
 ```json
