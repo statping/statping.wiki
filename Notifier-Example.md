@@ -1,4 +1,4 @@
-Below is a full example of a Statup notifier which will give you a good example of how to create your own.
+Below is a full example of a Statup notifier which will give you a good example of how to create your own. Insert your new notifier inside the `/notifiers` folder once your ready!
 
 ```go
 package notifiers
