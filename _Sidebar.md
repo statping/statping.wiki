@@ -62,4 +62,6 @@ Docker: `hunterlong/statup`
 
 [![Coverage Status](https://coveralls.io/repos/github/hunterlong/statup/badge.svg?branch=master)](https://coveralls.io/github/hunterlong/statup?branch=master)
 
+[![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statup.svg)](https://libraries.io/github/hunterlong/statup)
+
 [[Deployment]]
