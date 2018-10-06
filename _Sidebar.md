@@ -48,6 +48,8 @@ Docker: `hunterlong/statup`
 
 [![Build Status](https://travis-ci.com/hunterlong/statup.svg?branch=master)](https://travis-ci.com/hunterlong/statup)
 
+![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/hunterlong/statup.svg)](https://sourcegraph.com/github.com/hunterlong/statup)
+
 [![GitHub release](https://img.shields.io/github/release/hunterlong/statup.svg)](https://github.com/hunterlong/statup/releases/latest)
 
 [![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statup.svg)](https://hub.docker.com/r/hunterlong/statup/builds/)
