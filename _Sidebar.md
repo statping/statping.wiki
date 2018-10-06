@@ -50,6 +50,8 @@ Docker: `hunterlong/statup`
 
 [![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-hunterlong-statup-master)
 
+[![Code Climate](https://img.shields.io/codeclimate/maintainability/hunterlong/statup.svg)](https://codeclimate.com/github/hunterlong/statup)
+
 [![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/hunterlong/statup.svg)](https://sourcegraph.com/github.com/hunterlong/statup)
 
 [![GitHub release](https://img.shields.io/github/release/hunterlong/statup.svg)](https://github.com/hunterlong/statup/releases/latest)
