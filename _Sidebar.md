@@ -12,7 +12,7 @@
 
 [[Contributing]]
 
-[[Mobile App]
+[[Mobile App]]
 
 # Installation
 
