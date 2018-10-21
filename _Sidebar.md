@@ -12,6 +12,8 @@
 
 [[Contributing]]
 
+[[Mobile App]
+
 # Installation
 
 [[AWS EC2]]
