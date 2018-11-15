@@ -1,11 +1,10 @@
-Statup will soon have a mobile app so you can monitor your web services from Android and iPhone!
-
-<p align="center">
-<a href="https://play.google.com/store/apps/details?id=com.statup"><img src="https://img.cjx.io/google-play.svg"></a>
-<a href="#"><img src="https://img.cjx.io/app-store-badge.svg"></a>
-</p>
 
 <p align="center">
 <img width="40%" src="https://user-images.githubusercontent.com/7519499/48435584-b7ed5c00-e731-11e8-818a-8faf28a2fb54.gif">
 <img width="40%" src="https://user-images.githubusercontent.com/7519499/48435911-5aa5da80-e732-11e8-80c3-83b371c7e2de.gif">
+</p>
+
+<p align="center">
+<a href="https://play.google.com/store/apps/details?id=com.statup"><img src="https://img.cjx.io/google-play.svg"></a>
+<a href="#"><img src="https://img.cjx.io/app-store-badge.svg"></a>
 </p>
