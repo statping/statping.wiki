@@ -6,6 +6,6 @@ Statup will soon have a mobile app so you can monitor your web services from And
 </p>
 
 <p align="center">
-<img width="35%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statupgraph.png">
-<img width="35%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statuplists.png">
+<img width="40%" src="https://user-images.githubusercontent.com/7519499/48435584-b7ed5c00-e731-11e8-818a-8faf28a2fb54.gif">
+<img width="40%" src="https://user-images.githubusercontent.com/7519499/48435911-5aa5da80-e732-11e8-80c3-83b371c7e2de.gif">
 </p>
