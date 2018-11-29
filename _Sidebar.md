@@ -42,6 +42,8 @@
 
 [Grafana Dashboard](https://grafana.com/dashboards/6950)
 
+[[PGP Signature]]
+
 # Badges
 
 Docker: `hunterlong/statup`
