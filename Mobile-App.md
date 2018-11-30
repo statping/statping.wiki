@@ -1,5 +1,10 @@
 Statup has a free mobile app so you can monitor your websites and applications without the need of a computer. 
 
+<p align="center">
+<a href="https://play.google.com/store/apps/details?id=com.statup"><img src="https://img.cjx.io/google-play.svg"></a>
+<a href="https://testflight.apple.com/join/TuBIj25Q"><img src="https://img.cjx.io/app-store-badge.svg"></a>
+</p>
+
 ## Features
 
 - [x] Dashboard with up-to-date information about each service
@@ -15,7 +20,3 @@ The mobile app connects to your Statup API to view, edit, and delete values.
 <img width="40%" src="https://user-images.githubusercontent.com/7519499/48435911-5aa5da80-e732-11e8-80c3-83b371c7e2de.gif">
 </p>
 
-<p align="center">
-<a href="https://play.google.com/store/apps/details?id=com.statup"><img src="https://img.cjx.io/google-play.svg"></a>
-<a href="https://testflight.apple.com/join/TuBIj25Q"><img src="https://img.cjx.io/app-store-badge.svg"></a>
-</p>
