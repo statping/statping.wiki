@@ -44,15 +44,17 @@
 
 [[PGP Signature]]
 
-# Badges
-
-Docker: `hunterlong/statup`
+# Contact
 
 Email: `info@statup.io`
 
-[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statup)
+[![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/statup-app/general) `statup-app`
 
-[![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/statup-app/general)
+# Badges
+
+Docker: [hunterlong/statup](https://cloud.docker.com/repository/docker/hunterlong/statup/builds)
+
+[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statup)
 
 [![Build Status](https://travis-ci.com/hunterlong/statup.svg?branch=master)](https://travis-ci.com/hunterlong/statup)
 
