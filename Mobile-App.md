@@ -13,9 +13,11 @@ Statup has a free mobile app so you can monitor your websites and applications w
 - [x] View, create and edit **Messages**
 - [x] Enable/disable and update Notification settings
 - [x] Push Notifications when a service is online or offline
+- [x] View logs in real time
 - [x] Settings screen with useful information about your Statup instance.
 - [ ] View, create and edit Checkin's
-- [ ] Change Statup Settings (CDN, timezone, upgrade server, etc)
+- [ ] Change Statup Settings (CDN, timezone, footer, etc)
+- [ ] Show logs for outgoing Notifications
 
 The mobile app connects to your Statup API to view, edit, and delete values.
 
