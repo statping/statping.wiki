@@ -48,6 +48,8 @@
 
 Docker: `hunterlong/statup`
 
+Email: `info@statup.io`
+
 [![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statup)
 
 [![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/statup-app/general)
