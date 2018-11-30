@@ -1,3 +1,14 @@
+Statup has a free mobile app so you can monitor your websites and applications without the need of a computer. 
+
+## Features
+
+- [x] Dashboard with up-to-date information about each service
+- [x] View, create, and edit Services directly from app
+- [x] View, create and edit Users directly from app
+- [x] View, create and edit Messages directly from app
+- [x] Enable/disable and update Notification settings
+
+The mobile app connects to your Statup API to view, edit, and delete values.
 
 <p align="center">
 <img width="40%" src="https://user-images.githubusercontent.com/7519499/48435584-b7ed5c00-e731-11e8-818a-8faf28a2fb54.gif">
