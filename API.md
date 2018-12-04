@@ -1,7 +1,7 @@
 Statping includes a RESTFUL API so you can view, update, and edit your services with easy to use routes. You can currently view, update and delete services, view, create, update users, and get detailed information about the Statping instance. To make life easy, try out a Postman or Swagger JSON file and use it on your Statping Server.
 
 <p align="center">
-<a href="https://documenter.getpostman.com/view/1898229/RzZDhGuD">Postman</a> | <a href="https://github.com/hunterlong/statup/blob/master/source/tmpl/postman.json">Postman JSON Export</a> | <a href="https://github.com/hunterlong/statup/blob/master/dev/swagger.json">Swagger Export</a>
+<a href="https://documenter.getpostman.com/view/1898229/RzZDhGuD">Postman</a> | <a href="https://github.com/hunterlong/statping/blob/master/source/tmpl/postman.json">Postman JSON Export</a> | <a href="https://github.com/hunterlong/statping/blob/master/dev/swagger.json">Swagger Export</a>
 </p>
 
 ## Authentication
@@ -19,21 +19,21 @@ The services API endpoint will show you detailed information about services and 
 ### Viewing All Services
 - Endpoint: `/api/services`
 - Method: `GET`
-- Response: Array of [Services](https://github.com/hunterlong/statup/wiki/API#service-response)
+- Response: Array of [Services](https://github.com/hunterlong/statping/wiki/API#service-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
 ### Viewing Service
 - Endpoint: `/api/services/{id}`
 - Method: `GET`
-- Response: [Service](https://github.com/hunterlong/statup/wiki/API#service-response)
+- Response: [Service](https://github.com/hunterlong/statping/wiki/API#service-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
 ### Updating Service
 - Endpoint: `/api/services/{id}`
 - Method: `POST`
-- Response: [Service](https://github.com/hunterlong/statup/wiki/API#service-response)
+- Response: [Service](https://github.com/hunterlong/statping/wiki/API#service-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
@@ -57,7 +57,7 @@ POST Data:
 ### Deleting Service
 - Endpoint: `/api/services/{id}`
 - Method: `DELETE`
-- Response: [Object Response](https://github.com/hunterlong/statup/wiki/API#object-response)
+- Response: [Object Response](https://github.com/hunterlong/statping/wiki/API#object-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
@@ -77,21 +77,21 @@ The users API endpoint will show you users that are registered inside your Statp
 ### View All Users
 - Endpoint: `/api/users`
 - Method: `GET`
-- Response: Array of [Users](https://github.com/hunterlong/statup/wiki/API#user-response)
+- Response: Array of [Users](https://github.com/hunterlong/statping/wiki/API#user-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
 ### Viewing User
 - Endpoint: `/api/users/{id}`
 - Method: `GET`
-- Response: [User](https://github.com/hunterlong/statup/wiki/API#user-response)
+- Response: [User](https://github.com/hunterlong/statping/wiki/API#user-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
 ### Creating New User
 - Endpoint: `/api/users`
 - Method: `POST`
-- Response: [User](https://github.com/hunterlong/statup/wiki/API#user-response)
+- Response: [User](https://github.com/hunterlong/statping/wiki/API#user-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
@@ -108,7 +108,7 @@ POST Data:
 ### Updating User
 - Endpoint: `/api/users/{id}`
 - Method: `POST`
-- Response: [User](https://github.com/hunterlong/statup/wiki/API#user-response)
+- Response: [User](https://github.com/hunterlong/statping/wiki/API#user-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
@@ -125,7 +125,7 @@ POST Data:
 ### Deleting User
 - Endpoint: `/api/services/{id}`
 - Method: `DELETE`
-- Response: [Object Response](https://github.com/hunterlong/statup/wiki/API#object-response)
+- Response: [Object Response](https://github.com/hunterlong/statping/wiki/API#object-response)
 - Response Type: `application/json`
 - Request Type: `application/json`
 
