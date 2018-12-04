@@ -8,7 +8,7 @@ You can check if the Statping binary you downloaded is authentic by running a fe
 # Statping Public Key
 You can also download the key with the command below:
 ```
-wget -O statping.gpg https://raw.githubusercontent.com/hunterlong/statping/master/dev/statup.gpg
+wget https://statping.com/statping.gpg
 ```
 
 ```
