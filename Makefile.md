@@ -13,7 +13,7 @@ make run
 make test
 make coverage
 make docs
-# Building Statup
+# Building Statping
 make build-all
 make build-alpine
 make docker

@@ -5,19 +5,19 @@ docker run -it -p 8080:8080 hunterlong/statup
 ```
 
 # Development Docker Image
-If you want to run Statup that was build from the source, use the `dev` Docker image.
+If you want to run Statping that was build from the source, use the `dev` Docker image.
 ```bash
 docker run -it -p 8080:8080 hunterlong/statup:dev
 ```
 
 # Cypress Testing Docker Image
-This Docker image will pull the latest version of Statup and test the web interface with [Cypress](https://www.cypress.io/).
+This Docker image will pull the latest version of Statping and test the web interface with [Cypress](https://www.cypress.io/).
 ```bash
 docker run -it -p 8080:8080 hunterlong/statup:cypress
 ```
 
 #### Or use Docker Compose
-This Docker Compose file inlcudes NGINX, Postgres, and Statup.
+This Docker Compose file inlcudes NGINX, Postgres, and Statping.
 
 ### Docker Compose with NGINX and Postgres
 Once you initiate the `docker-compose.yml` file below go to http://localhost and you'll be forwarded to the /setup page. 
@@ -71,7 +71,7 @@ services:
       DB_PASS: password123
       DB_DATABASE: statup
       NAME: EC2 Example
-      DESCRIPTION: This is a Statup Docker Compose instance
+      DESCRIPTION: This is a Statping Docker Compose instance
 
   postgres:
     container_name: postgres
@@ -99,7 +99,7 @@ docker-compose up -d
 ```
 
 #### Docker Compose with Automatic SSL
-You can automatically start a Statup server with automatic SSL encryption using this docker-compose file. First point your domain's DNS to the Statup server, and then run this docker-compose command with DOMAIN and EMAIL. Email is for letsencrypt services.
+You can automatically start a Statping server with automatic SSL encryption using this docker-compose file. First point your domain's DNS to the Statping server, and then run this docker-compose command with DOMAIN and EMAIL. Email is for letsencrypt services.
 ```bash
 wget https://raw.githubusercontent.com/hunterlong/statup/master/servers/docker-compose-ssl.yml
 

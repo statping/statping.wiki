@@ -1,11 +1,11 @@
-You can check if the Statup binary you downloaded is authentic by running a few commands.
+You can check if the Statping binary you downloaded is authentic by running a few commands.
 
 ### Steps to Authenticate
-1. Download the Statup `tar.gz` file from [Latest Releases](https://github.com/hunterlong/statup/releases/latest) and extract the Statup binary and the `statup.asc` file.
+1. Download the Statping `tar.gz` file from [Latest Releases](https://github.com/hunterlong/statup/releases/latest) and extract the Statping binary and the `statup.asc` file.
 2. Run command: `gpg --verify statup.asc`
-3. You should see `Good signature from "Hunter Long <info@statup.io>" [ultimate]`.
+3. You should see `Good signature from "Hunter Long <info@statping.com>" [ultimate]`.
 
-# Statup Public Key
+# Statping Public Key
 You can also download the key with the command below:
 ```
 wget -O statup.gpg https://raw.githubusercontent.com/hunterlong/statup/master/dev/statup.gpg

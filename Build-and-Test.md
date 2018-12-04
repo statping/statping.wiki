@@ -8,14 +8,14 @@ go get -v
 ```
 
 ### Install go.rice
-Statup uses go.rice to compile HTML, JS, and CSS files into it's single binary output. 
+Statping uses go.rice to compile HTML, JS, and CSS files into it's single binary output.
 ```
 go get github.com/GeertJohan/go.rice
 go get github.com/GeertJohan/go.rice/rice
 ```
 
-### Build Statup Binary
-Statup uses go.rice to compile HTML, JS, and CSS files into it's single binary output. 
+### Build Statping Binary
+Statping uses go.rice to compile HTML, JS, and CSS files into it's single binary output.
 ```
 rice embed-go
 go build -o statup .

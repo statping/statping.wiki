@@ -1,6 +1,6 @@
 # Overview
 
-[[Start Statup]]
+[[Start Statping]]
 
 [[Features]]
 
@@ -32,7 +32,7 @@
 
 # Extras
 
-[[Statup Plugins]]
+[[Statping Plugins]]
 
 [[Config with .env File]]
 
@@ -46,7 +46,7 @@
 
 # Contact
 
-Email: `info@statup.io`
+Email: `info@statping.com`
 
 [![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/statup-app/general) `statup-app`
 

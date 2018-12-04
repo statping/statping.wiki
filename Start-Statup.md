@@ -1,4 +1,4 @@
-Statup is built for many different operating systems, choose yours below.
+Statping is built for many different operating systems, choose yours below.
 
 # MacOS
 ```shell

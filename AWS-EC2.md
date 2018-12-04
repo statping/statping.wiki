@@ -1,4 +1,4 @@
-Running Statup on the smallest EC2 server is very quick using the AWS AMI Image. When the AMI image boots it will automatically run the [init.sh](https://github.com/hunterlong/statup/blob/master/servers/init.sh) script to update Docker containers and remove unused containers/images. The server will also re-download the init.sh script to make sure it is up-to-date with the latest updates and bug fixes.
+Running Statping on the smallest EC2 server is very quick using the AWS AMI Image. When the AMI image boots it will automatically run the [init.sh](https://github.com/hunterlong/statup/blob/master/servers/init.sh) script to update Docker containers and remove unused containers/images. The server will also re-download the init.sh script to make sure it is up-to-date with the latest updates and bug fixes.
 
 # AMI Image
 Choose the correct AMI Image ID based on your AWS region.
@@ -8,7 +8,7 @@ Choose the correct AMI Image ID based on your AWS region.
 - us-west-2 `ami-7be8a103`
 
 # EC2 Server Features
-Running your Statup server on a small EC2 instance is perfect for most users. Below you'll find some commands to get up and running in seconds.
+Running your Statping server on a small EC2 instance is perfect for most users. Below you'll find some commands to get up and running in seconds.
 - Super cheap on the t2.nano (~$4.60 monthly)
 - Small usage, 8gb of hard drive
 - Automatic SSL certificate if you require it
@@ -20,7 +20,7 @@ Running your Statup server on a small EC2 instance is perfect for most users. Be
 ## Create Security Groups
 Using the AWS CLI you can copy and paste the commands below to auto create everything for you. The server opens port 80 and 443.
 ```bash
-aws ec2 create-security-group --group-name StatupPublicHTTP --description "Statup HTTP Server on port 80 and 443"
+aws ec2 create-security-group --group-name StatpingPublicHTTP --description "Statping HTTP Server on port 80 and 443"
 # will response back a Group ID. Copy ID and use it for --group-id below.
 ```
 ```bash
@@ -37,7 +37,7 @@ aws ec2 run-instances \
     --security-group-ids sg-7e8b830f
 ```
 ## Create EC2 with Automatic SSL Certification
-This is an awesome way to do things, start a Statup server with an SSL cert that will automatically regenerate when its near expiration time. You'll need to point your domain's A record (IP address) or CNAME (public DNS endpoint) to use this feature.
+This is an awesome way to do things, start a Statping server with an SSL cert that will automatically regenerate when its near expiration time. You'll need to point your domain's A record (IP address) or CNAME (public DNS endpoint) to use this feature.
 ```bash
 wget https://raw.githubusercontent.com/hunterlong/statup/master/servers/ec2-ssl.sh
 ```
@@ -62,6 +62,6 @@ aws ec2 run-instances \
 - 8gb SSD Memory
 - 0.5gb RAM
 - Docker with Docker Compose installed
-- Running Statup, NGINX, and Postgres
+- Running Statping, NGINX, and Postgres
 - boot scripts to automatically clean unused containers.
 

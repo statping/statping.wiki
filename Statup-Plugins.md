@@ -1,17 +1,17 @@
-Since Statup is built in Go Language we can use the [Go Plugin](https://golang.org/pkg/plugin/) feature to create dynamic plugins that run on load. Statup has an event anytime anything happens, you can create your own plugins and do any type of function. To implement your own ideas into Statup, use the plugin using the [statup/plugin](https://github.com/hunterlong/statup/blob/master/plugin/main.go) package.
+Since Statping is built in Go Language we can use the [Go Plugin](https://golang.org/pkg/plugin/) feature to create dynamic plugins that run on load. Statping has an event anytime anything happens, you can create your own plugins and do any type of function. To implement your own ideas into Statping, use the plugin using the [statup/plugin](https://github.com/hunterlong/statup/blob/master/plugin/main.go) package.
 ```
 go get github.com/hunterlong/statup/plugin
 ```
 
 ## Example Plugin
-Start off with the [Example Statup Plugin](https://github.com/hunterlong/statup_plugin) that includes all the interfaces and some custom options for you to expand on. You can include any type of function in your own plugin!
+Start off with the [Example Statping Plugin](https://github.com/hunterlong/statup_plugin) that includes all the interfaces and some custom options for you to expand on. You can include any type of function in your own plugin!
 
 <p align="center">
 <img width="95%" src="https://img.cjx.io/statuppluginrun.gif">
 </p>
 
 ## Building Plugins
-Plugins don't need a push request and they can be private! You'll need to compile your plugin to the Golang `.so` binary format. Once you've built your plugin, insert it into the `plugins` folder in your Statup directory and reboot the application. Clone the [Example Statup Plugin](https://github.com/hunterlong/statup_plugin) repo and try to build it yourself!
+Plugins don't need a push request and they can be private! You'll need to compile your plugin to the Golang `.so` binary format. Once you've built your plugin, insert it into the `plugins` folder in your Statping directory and reboot the application. Clone the [Example Statping Plugin](https://github.com/hunterlong/statup_plugin) repo and try to build it yourself!
 
 #### Build Requirements
 - You must have `main.go`
@@ -22,10 +22,10 @@ git clone https://github.com/hunterlong/statup_plugin
 cd statup-plugin
 go build -buildmode=plugin -o example.so
 ```
-###### Insert `example.so` into the `plugins` directory and reload Statup
+###### Insert `example.so` into the `plugins` directory and reload Statping
 
-## Testing Statup Plugins
-Statup includes a couple tools to help you on your Plugin journey, you can use `statup test plugins` command to test all plugins in your `/plugins` folder. This test will attempt to parse your plugin details, and then it will send events for your plugin to be fired. 
+## Testing Statping Plugins
+Statping includes a couple tools to help you on your Plugin journey, you can use `statup test plugins` command to test all plugins in your `/plugins` folder. This test will attempt to parse your plugin details, and then it will send events for your plugin to be fired.
 ```
 statup test plugins
 ```
@@ -33,10 +33,10 @@ statup test plugins
 <img width="85%" src="https://img.cjx.io/statupplugintester.gif">
 </p>
 
-Your plugin should be able to parse and receive events before distributing it. The test tools creates a temporary database (SQLite) that your plugin can interact with. Statup uses [upper.io/db.v3](https://upper.io/db.v3) for database interactions. The database is passed to your plugin `OnLoad(db sqlbuilder.Database)`, so you can use the `db` variable passed here.
+Your plugin should be able to parse and receive events before distributing it. The test tools creates a temporary database (SQLite) that your plugin can interact with. Statping uses [upper.io/db.v3](https://upper.io/db.v3) for database interactions. The database is passed to your plugin `OnLoad(db sqlbuilder.Database)`, so you can use the `db` variable passed here.
 
-## Statup Plugin Interface
-Please remember Golang plugin's are very new and Statup plugin package may change and 'could' brake your plugin. Checkout the [statup/plugin package](https://github.com/hunterlong/statup/blob/master/plugin/main.go) to see the most current interfaces. 
+## Statping Plugin Interface
+Please remember Golang plugin's are very new and Statping plugin package may change and 'could' brake your plugin. Checkout the [statup/plugin package](https://github.com/hunterlong/statup/blob/master/plugin/main.go) to see the most current interfaces.
 ```go
 type PluginActions interface {
 	GetInfo() Info
@@ -61,14 +61,14 @@ type PluginActions interface {
 ```
 
 ## Event Parameters
-All event interfaces for the Statup Plugin will return a `map[string]interface{}` type, this is because the plugin package will most likely update and change in the future, but using this type will allow your plugin to continue even after updates.
+All event interfaces for the Statping Plugin will return a `map[string]interface{}` type, this is because the plugin package will most likely update and change in the future, but using this type will allow your plugin to continue even after updates.
 
 ## Example of an Event
 Knowing what happens during an event is important for your plugin. For example, lets have an event that echo something when a service has a Failure status being issued. Checkout some example below to see how this golang plugin action works. 
 
 ```go
 func (p pkg) OnSuccess(data map[string]interface{}) {
-    fmt.Println("Statup Example Plugin received a successful service hit! ")
+    fmt.Println("Statping Example Plugin received a successful service hit! ")
     fmt.Println("Name:    ", data["Name"])
     fmt.Println("Domain:  ", data["Domain"])
     fmt.Println("Method:  ", data["Method"])
@@ -88,7 +88,7 @@ func OnFailure(service map[string]interface{}) {
 ```go
 func (p pkg) OnLoad(db sqlbuilder.Database) {
     fmt.Println("=============================================================")
-    fmt.Printf("  Statup Example Plugin Loaded using %v database\n", db.Name())
+    fmt.Printf("  Statping Example Plugin Loaded using %v database\n", db.Name())
     fmt.Println("=============================================================")
 }
 ```
@@ -96,7 +96,7 @@ func (p pkg) OnLoad(db sqlbuilder.Database) {
 
 
 ## Interacting with Database
-The Example Statup Plugin includes a variable `Database` that will allow you to interact with the Statup database. Checkout [database.go](https://github.com/hunterlong/statup_plugin/blob/master/database.go) to see a full example of Create, Read, Update and then Deleting a custom Communication entry into the database.
+The Example Statping Plugin includes a variable `Database` that will allow you to interact with the Statping database. Checkout [database.go](https://github.com/hunterlong/statup_plugin/blob/master/database.go) to see a full example of Create, Read, Update and then Deleting a custom Communication entry into the database.
 ```go
 // Insert a new communication into database
 // once inserted, return the Communication
@@ -111,7 +111,7 @@ func (c *Communication) Create() *Communication {
 ```
 
 ## Custom HTTP Routes
-Plugin's can include their own HTTP route to accept GET/POST requests. Route are loaded after Statup loads all of it's Routes. Checkout [routes.go](https://github.com/hunterlong/statup_plugin/blob/master/routes.go) on the example plugin to see a full example of how to use it. 
+Plugin's can include their own HTTP route to accept GET/POST requests. Route are loaded after Statping loads all of it's Routes. Checkout [routes.go](https://github.com/hunterlong/statup_plugin/blob/master/routes.go) on the example plugin to see a full example of how to use it.
 ```go
 // You must have a Routes() method in your plugin
 func (p *pkg) Routes() []plugin.Routing {

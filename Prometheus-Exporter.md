@@ -1,12 +1,12 @@
-Statup includes a prometheus exporter so you can have even more monitoring power with your services. The prometheus exporter can be seen on `/metrics`, simply create another exporter in your prometheus config. Use your Statup API Secret for the Authorization Bearer header, the `/metrics` URL is dedicated for Prometheus and requires the correct API Secret has `Authorization` header.
+Statping includes a prometheus exporter so you can have even more monitoring power with your services. The prometheus exporter can be seen on `/metrics`, simply create another exporter in your prometheus config. Use your Statping API Secret for the Authorization Bearer header, the `/metrics` URL is dedicated for Prometheus and requires the correct API Secret has `Authorization` header.
 
 # Grafana Dashboard
-Statup has a [Grafana Dashboard](https://grafana.com/dashboards/6950) that you can quickly implement if you've added your Statup service to Prometheus. Import Dashboard ID: `6950` into your Grafana dashboard and watch the metrics come in!
+Statping has a [Grafana Dashboard](https://grafana.com/dashboards/6950) that you can quickly implement if you've added your Statping service to Prometheus. Import Dashboard ID: `6950` into your Grafana dashboard and watch the metrics come in!
 
 <p align="center"><img width="80%" src="https://img.cjx.io/statupgrafana.png"></p>
 
 ## Basic Prometheus Exporter
-If you have Statup and the Prometheus server in the same Docker network, you can use the yaml config below.
+If you have Statping and the Prometheus server in the same Docker network, you can use the yaml config below.
 ```yaml
 scrape_configs:
   - job_name: 'statup'
@@ -37,9 +37,9 @@ statup_service_latency{id="1" name="Google"} 12
 statup_service_online{id="1" name="Google"} 1
 statup_service_status_code{id="1" name="Google"} 200
 statup_service_response_length{id="1" name="Google"} 10777
-statup_service_failures{id="2" name="Statup.io"} 0
-statup_service_latency{id="2" name="Statup.io"} 3
-statup_service_online{id="2" name="Statup.io"} 1
-statup_service_status_code{id="2" name="Statup.io"} 200
-statup_service_response_length{id="2" name="Statup.io"} 2
+statup_service_failures{id="2" name="Statping.com"} 0
+statup_service_latency{id="2" name="Statping.com"} 3
+statup_service_online{id="2" name="Statping.com"} 1
+statup_service_status_code{id="2" name="Statping.com"} 200
+statup_service_response_length{id="2" name="Statping.com"} 2
 ```

@@ -1,11 +1,11 @@
-Statup includes a RESTFUL API so you can view, update, and edit your services with easy to use routes. You can currently view, update and delete services, view, create, update users, and get detailed information about the Statup instance. To make life easy, try out a Postman or Swagger JSON file and use it on your Statup Server.
+Statping includes a RESTFUL API so you can view, update, and edit your services with easy to use routes. You can currently view, update and delete services, view, create, update users, and get detailed information about the Statping instance. To make life easy, try out a Postman or Swagger JSON file and use it on your Statping Server.
 
 <p align="center">
 <a href="https://documenter.getpostman.com/view/1898229/RzZDhGuD">Postman</a> | <a href="https://github.com/hunterlong/statup/blob/master/source/tmpl/postman.json">Postman JSON Export</a> | <a href="https://github.com/hunterlong/statup/blob/master/dev/swagger.json">Swagger Export</a>
 </p>
 
 ## Authentication
-Authentication uses the Statup API Secret to accept remote requests. You can find the API Secret in the Settings page of your Statup server. To send requests to your Statup API, include a Authorization Header when you send the request. The API will accept any one of the headers below.
+Authentication uses the Statping API Secret to accept remote requests. You can find the API Secret in the Settings page of your Statping server. To send requests to your Statping API, include a Authorization Header when you send the request. The API will accept any one of the headers below.
 
 - HTTP Header: `Authorization: API SECRET HERE`
 - HTTP Header: `Authorization: Bearer API SECRET HERE`
@@ -72,7 +72,7 @@ Response:
 ```
 
 ## Users
-The users API endpoint will show you users that are registered inside your Statup instance.
+The users API endpoint will show you users that are registered inside your Statping instance.
 
 ### View All Users
 - Endpoint: `/api/users`
@@ -204,9 +204,9 @@ Response:
 ```json
 {
     "name": "Awesome Status",
-    "description": "An awesome status page by Statup",
+    "description": "An awesome status page by Statping",
     "footer": "This is my custom footer",
-    "domain": "https://demo.statup.io",
+    "domain": "https://demo.statping.com",
     "version": "v0.56",
     "migration_id": 1536768413,
     "created_at": "2018-09-12T09:06:53.905374829-07:00",

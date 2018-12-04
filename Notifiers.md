@@ -2,7 +2,7 @@
 <img width="80%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statupnotifiers.png">
 </p>
 
-Statup includes multiple Notifiers to alert you when your services are offline. You can also create your own notifier and send a Push Request to this repo! Creating a custom notifier is pretty easy as long as you follow the requirements. A notifier will automatically be installed into the users Statup database, and form values will save without any hassles. 💃 
+Statping includes multiple Notifiers to alert you when your services are offline. You can also create your own notifier and send a Push Request to this repo! Creating a custom notifier is pretty easy as long as you follow the requirements. A notifier will automatically be installed into the users Statping database, and form values will save without any hassles. 💃
 
 <p align="center">
 <a href="https://github.com/hunterlong/statup/wiki/Notifier-Example">Example Code</a> | <a href="https://github.com/hunterlong/statup/wiki/Notifier-Events">Events</a> | <a href="https://github.com/hunterlong/statup/tree/master/notifiers">View Notifiers</a><br>
@@ -16,7 +16,7 @@ Statup includes multiple Notifiers to alert you when your services are offline. 
 - Should have a form for user to input their variables/keys. `Form: []notifier.NotificationForm`
 
 ## Notifier Interface (required)
-Statup has the `Notifier` interface which you'll need to include in your notifier. Statup includes many other events/triggers for your notifier, checkout <a href="https://github.com/hunterlong/statup/wiki/Notifier-Events">Notifier Events</a> to see all of them.
+Statping has the `Notifier` interface which you'll need to include in your notifier. Statping includes many other events/triggers for your notifier, checkout <a href="https://github.com/hunterlong/statup/wiki/Notifier-Events">Notifier Events</a> to see all of them.
 ```go
 // Notifier interface is required to create a new Notifier
 type Notifier interface {
