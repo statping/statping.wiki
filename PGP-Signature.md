@@ -6,6 +6,8 @@ You can check if the Statping binary you downloaded is authentic by running a fe
 3. You should see `Good signature from "Hunter Long <info@statping.com>" [ultimate]`.
 
 # Statping Public Key
+- [https://statping.com/statping.gpg](https://statping.com/statping.gpg)
+
 You can also download the key with the command below:
 ```
 wget https://statping.com/statping.gpg
