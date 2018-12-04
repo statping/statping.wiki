@@ -2,8 +2,8 @@ Statping is built for many different operating systems, choose yours below.
 
 # MacOS
 ```shell
-brew tap hunterlong/statup
-brew install statup
+brew tap hunterlong/statping
+brew install statping
 
 statup
 # your server is running on port 8080 by default (--port 8080)
