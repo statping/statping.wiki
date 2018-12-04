@@ -11,6 +11,7 @@ You can also download the key with the command below:
 wget https://statping.com/statping.gpg
 ```
 
+###### `statping.gpg`
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
