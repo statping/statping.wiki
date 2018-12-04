@@ -1,19 +1,19 @@
 # Latest Docker Image
 The `latest` Docker image uses Alpine Linux to keep it ultra small. 
 ```bash
-docker run -it -p 8080:8080 hunterlong/statup
+docker run -it -p 8080:8080 hunterlong/statping
 ```
 
 # Development Docker Image
 If you want to run Statping that was build from the source, use the `dev` Docker image.
 ```bash
-docker run -it -p 8080:8080 hunterlong/statup:dev
+docker run -it -p 8080:8080 hunterlong/statping:dev
 ```
 
 # Cypress Testing Docker Image
 This Docker image will pull the latest version of Statping and test the web interface with [Cypress](https://www.cypress.io/).
 ```bash
-docker run -it -p 8080:8080 hunterlong/statup:cypress
+docker run -it -p 8080:8080 hunterlong/statping:cypress
 ```
 
 #### Or use Docker Compose
@@ -53,7 +53,7 @@ services:
 
   statup:
     container_name: statup
-    image: hunterlong/statup:latest
+    image: hunterlong/statping:latest
     restart: always
     networks:
       - internet
@@ -94,14 +94,14 @@ networks:
 ```
 Or a simple wget...
 ```bash
-wget https://raw.githubusercontent.com/hunterlong/statup/master/servers/docker-compose.yml
+wget https://raw.githubusercontent.com/hunterlong/statping/master/servers/docker-compose.yml
 docker-compose up -d
 ```
 
 #### Docker Compose with Automatic SSL
 You can automatically start a Statping server with automatic SSL encryption using this docker-compose file. First point your domain's DNS to the Statping server, and then run this docker-compose command with DOMAIN and EMAIL. Email is for letsencrypt services.
 ```bash
-wget https://raw.githubusercontent.com/hunterlong/statup/master/servers/docker-compose-ssl.yml
+wget https://raw.githubusercontent.com/hunterlong/statping/master/servers/docker-compose-ssl.yml
 
 LETSENCRYPT_HOST=mydomain.com \
     LETSENCRYPT_EMAIL=info@mydomain.com \
@@ -150,7 +150,7 @@ services:
 
   statup:
     container_name: statup
-    image: hunterlong/statup:latest
+    image: hunterlong/statping:latest
     restart: always
     networks:
       - internet

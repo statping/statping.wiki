@@ -1,5 +1,5 @@
 # Mac
 ```
-brew tap hunterlong/statup
+brew tap hunterlong/statping
 brew install statup
 ```

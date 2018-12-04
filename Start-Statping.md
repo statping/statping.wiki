@@ -10,7 +10,7 @@ statup
 ```
 
 # Windows
-[Download the latest `statup-windows-x64.zip`](https://github.com/hunterlong/statup/releases/latest) un-zip and run the `statup` binary. 
+[Download the latest `statup-windows-x64.zip`](https://github.com/hunterlong/statping/releases/latest) un-zip and run the `statup` binary.
 
 # Linux
 ```shell
@@ -21,11 +21,11 @@ statup
 ```
 # Docker
 ```shell
-docker run -it -p 8080:8080 hunterlong/statup
+docker run -it -p 8080:8080 hunterlong/statping
 ```
 
 # Raspberry Pi
-[Download the latest `statup-linux-arm7.tar.gz`](https://github.com/hunterlong/statup/releases/latest) and un-zip and run the `statup` binary. 
+[Download the latest `statup-linux-arm7.tar.gz`](https://github.com/hunterlong/statping/releases/latest) and un-zip and run the `statup` binary.
 
 # AWS
-Checkout the AWS installation on EC2 server on the [https://github.com/hunterlong/statup/wiki/AWS-EC2](AWS Wiki).
+Checkout the AWS installation on EC2 server on the [https://github.com/hunterlong/statping/wiki/AWS-EC2](AWS Wiki).

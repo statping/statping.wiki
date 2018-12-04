@@ -60,18 +60,18 @@ Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterl
 
 [![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-hunterlong-statup-master)
 
-[![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/hunterlong/statup/maintainability)
+[![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/hunterlong/statping/maintainability)
 
 [![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/hunterlong/statping.svg)](https://sourcegraph.com/github.com/hunterlong/statping)
 
 [![GitHub release](https://img.shields.io/github/release/hunterlong/statping.svg)](https://github.com/hunterlong/statping/releases/latest)
 
-[![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statping.svg)](https://hub.docker.com/r/hunterlong/statup/builds/)
+[![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statping.svg)](https://hub.docker.com/r/hunterlong/statping/builds/)
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/hunterlong/statping)](https://goreportcard.com/report/github.com/hunterlong/statping)
 
 [![Coverage Status](https://coveralls.io/repos/github/hunterlong/statping/badge.svg?branch=master)](https://coveralls.io/github/hunterlong/statping?branch=master)
 
-[![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statup.svg)](https://libraries.io/github/hunterlong/statup)
+[![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statping.svg)](https://libraries.io/github/hunterlong/statping)
 
 [[Deployment]]

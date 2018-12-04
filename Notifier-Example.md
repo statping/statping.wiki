@@ -1,6 +1,6 @@
 Below is a full example of a Statping notifier which will give you a good example of how to create your own. Insert your new notifier inside the `/notifiers` folder once your ready!
 
-[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statup/core/notifier)
+[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statping/core/notifier)
 
 ```go
 package notifiers
@@ -8,8 +8,8 @@ package notifiers
 import (
 	"errors"
 	"fmt"
-	"github.com/hunterlong/statup/types"
-        "github.com/hunterlong/statup/core/notifier"
+	"github.com/hunterlong/statping/types"
+        "github.com/hunterlong/statping/core/notifier"
 	"time"
 )
 

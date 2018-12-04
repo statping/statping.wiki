@@ -1,7 +1,7 @@
 # Installing on Mac
 Statping includes an easy to use [Homebrew Formula](https://github.com/hunterlong/homebrew-statup) to quick get your Status Page up and running locally. Statping on brew is automatically generated for each new release to master. Install with the commands below,
 ```bash
-brew tap hunterlong/statup
+brew tap hunterlong/statping
 brew install statup
 ```
 

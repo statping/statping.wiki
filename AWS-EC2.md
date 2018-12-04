@@ -1,4 +1,4 @@
-Running Statping on the smallest EC2 server is very quick using the AWS AMI Image. When the AMI image boots it will automatically run the [init.sh](https://github.com/hunterlong/statup/blob/master/servers/init.sh) script to update Docker containers and remove unused containers/images. The server will also re-download the init.sh script to make sure it is up-to-date with the latest updates and bug fixes.
+Running Statping on the smallest EC2 server is very quick using the AWS AMI Image. When the AMI image boots it will automatically run the [init.sh](https://github.com/hunterlong/statping/blob/master/servers/init.sh) script to update Docker containers and remove unused containers/images. The server will also re-download the init.sh script to make sure it is up-to-date with the latest updates and bug fixes.
 
 # AMI Image
 Choose the correct AMI Image ID based on your AWS region.
@@ -39,7 +39,7 @@ aws ec2 run-instances \
 ## Create EC2 with Automatic SSL Certification
 This is an awesome way to do things, start a Statping server with an SSL cert that will automatically regenerate when its near expiration time. You'll need to point your domain's A record (IP address) or CNAME (public DNS endpoint) to use this feature.
 ```bash
-wget https://raw.githubusercontent.com/hunterlong/statup/master/servers/ec2-ssl.sh
+wget https://raw.githubusercontent.com/hunterlong/statping/master/servers/ec2-ssl.sh
 ```
 
 ```bash

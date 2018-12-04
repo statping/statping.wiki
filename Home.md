@@ -38,7 +38,7 @@ Creating a custom notifier is pretty easy as long as you follow the requirements
 
 ## User Created Plugins
 Statping isn't just another Status Page for your applications, it's a framework that allows you to create your own plugins to interact with every element of your status page.
-Plugin are created in Golang using the [statup/plugin](https://github.com/hunterlong/statup/tree/master/plugin) golang package. The plugin package has a list of 
+Plugin are created in Golang using the [statup/plugin](https://github.com/hunterlong/statping/tree/master/plugin) golang package. The plugin package has a list of
 interfaces/events to accept into your own plugin application. 
 
 ## Exporting Static HTML
