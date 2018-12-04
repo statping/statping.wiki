@@ -52,25 +52,25 @@ Email: `info@statping.com`
 
 # Badges
 
-Docker: [hunterlong/statup](https://cloud.docker.com/repository/docker/hunterlong/statup/builds)
+Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterlong/statping/builds)
 
-[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statup)
+[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statping)
 
-[![Build Status](https://travis-ci.com/hunterlong/statup.svg?branch=master)](https://travis-ci.com/hunterlong/statup)
+[![Build Status](https://travis-ci.com/hunterlong/statping.svg?branch=master)](https://travis-ci.com/hunterlong/statping)
 
 [![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-hunterlong-statup-master)
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/hunterlong/statup/maintainability)
 
-[![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/hunterlong/statup.svg)](https://sourcegraph.com/github.com/hunterlong/statup)
+[![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/hunterlong/statping.svg)](https://sourcegraph.com/github.com/hunterlong/statping)
 
-[![GitHub release](https://img.shields.io/github/release/hunterlong/statup.svg)](https://github.com/hunterlong/statup/releases/latest)
+[![GitHub release](https://img.shields.io/github/release/hunterlong/statping.svg)](https://github.com/hunterlong/statping/releases/latest)
 
-[![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statup.svg)](https://hub.docker.com/r/hunterlong/statup/builds/)
+[![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statping.svg)](https://hub.docker.com/r/hunterlong/statup/builds/)
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/hunterlong/statup)](https://goreportcard.com/report/github.com/hunterlong/statup)
+[![Go Report Card](https://goreportcard.com/badge/github.com/hunterlong/statping)](https://goreportcard.com/report/github.com/hunterlong/statping)
 
-[![Coverage Status](https://coveralls.io/repos/github/hunterlong/statup/badge.svg?branch=master)](https://coveralls.io/github/hunterlong/statup?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/hunterlong/statping/badge.svg?branch=master)](https://coveralls.io/github/hunterlong/statping?branch=master)
 
 [![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statup.svg)](https://libraries.io/github/hunterlong/statup)
 
