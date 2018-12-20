@@ -16,4 +16,4 @@ Many other website monitoring applications will collect data until the server fa
 Receive email notifications if your website or application goes offline. Statping includes SMTP connections so you can use AWS SES, or any other SMTP emailing service. Go in the Email Settings in Settings to configure these options.
 
 # Prometheus Exporter
-If you want a deeper view of your applications status, you can use Grafana and Prometheus to graph all types of data about your services.
+If you want a deeper view of your applications status, you can use Grafana and Prometheus to graph all types of data about your services. Read more about the [Prometheus Exporter](https://github.com/hunterlong/statping/wiki/Prometheus-Exporter)
