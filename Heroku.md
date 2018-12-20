@@ -1,1 +1,3 @@
 I'm still working on a `app.json` for Heroku. Can't be that bad...
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/hunterlong/statping/tree/master)
