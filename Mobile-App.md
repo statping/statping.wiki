@@ -2,7 +2,7 @@ Statping has a free mobile app so you can monitor your websites and applications
 
 <p align="center">
 <a href="https://play.google.com/store/apps/details?id=com.statping"><img src="https://img.cjx.io/google-play.svg"></a>
-<a href="https://testflight.apple.com/join/teFUckJm"><img src="https://img.cjx.io/app-store-badge.svg"></a>
+<a href="https://itunes.apple.com/us/app/apple-store/id1445513219"><img src="https://img.cjx.io/app-store-badge.svg"></a>
 </p>
 
 ## Features
