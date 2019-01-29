@@ -1,7 +1,5 @@
 # Overview
 
-[[Start Statping]]
-
 [[Features]]
 
 [[Types of Monitoring]]
