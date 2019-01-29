@@ -18,6 +18,7 @@ ADMIN_USER=admin
 ADMIN_PASS=admin
 ADMIN_EMAIL=info@admin.com
 USE_CDN=true
+POSTGRES_SSL=false # enable ssl_mode for postgres (true/false)
 
 IS_DOCKER=false
 IS_AWS=false
