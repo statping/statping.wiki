@@ -5,20 +5,6 @@ Statping has a free mobile app so you can monitor your websites and applications
 <a href="https://itunes.apple.com/us/app/apple-store/id1445513219"><img src="https://img.cjx.io/app-store-badge.svg"></a>
 </p>
 
-## Features
-
-- [x] Dashboard with up-to-date information about each service
-- [x] View, create, and edit **Services**
-- [x] View, create and edit **Users**
-- [x] View, create and edit **Messages**
-- [x] Enable/disable and update **Notification** settings
-- [x] **Push Notifications** when a service is online or offline
-- [x] View **Logs** in real time
-- [x] **Settings** screen with useful information about your Statping instance.
-- [ ] View, create and edit **Checkin's**
-- [ ] Change Statping Settings (CDN, timezone, footer, etc)
-- [ ] Show logs for outgoing Notifications
-
 The mobile app connects to your Statping API to view, edit, and delete values.
 
 <p align="center">
