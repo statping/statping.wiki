@@ -16,9 +16,9 @@
 
 # Installation
 
-[[AWS EC2]]
-
 [[Docker]]
+
+[[AWS EC2]]
 
 [[Mac]]
 
@@ -26,13 +26,11 @@
 
 [[Windows]]
 
-[[Heroku]]
-
-[[SSL]]
+# Extras
 
 [[Makefile]]
 
-# Extras
+[[SSL]]
 
 [[Statping Plugins]]
 
