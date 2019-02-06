@@ -5,10 +5,7 @@ Statping has a free mobile app so you can monitor your websites and applications
 <a href="https://itunes.apple.com/us/app/apple-store/id1445513219"><img src="https://img.cjx.io/app-store-badge.svg"></a>
 </p>
 
-The mobile app connects to your Statping API to view, edit, and delete values.
-
 <p align="center">
-<img width="40%" src="https://user-images.githubusercontent.com/7519499/48435584-b7ed5c00-e731-11e8-818a-8faf28a2fb54.gif">
-<img width="40%" src="https://user-images.githubusercontent.com/7519499/48435911-5aa5da80-e732-11e8-80c3-83b371c7e2de.gif">
+<img src="https://img.cjx.io/statping_iphone_bk.png">
 </p>
 
