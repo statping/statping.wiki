@@ -15,3 +15,9 @@ bash <(curl -s https://statping.com/install.sh)
 ```
 
 Once you've installed it, checkout which version you have by running `statping version`.
+
+# Compiling SCSS for Custom Theme
+Statping requires `sass` to be installed to the local machine to compile SCSS into CSS if you want to use the Custom Theme features. 
+
+- Node: `npm install sass -g`
+- Ruby: `gem install sass`
