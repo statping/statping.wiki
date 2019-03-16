@@ -36,6 +36,8 @@
 
 [[Config with .env File]]
 
+[[config.yml]]
+
 [[Static HTML Exporter]]
 
 [[Prometheus Exporter]]
