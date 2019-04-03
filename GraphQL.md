@@ -5,10 +5,14 @@ Statping implements the [GraphQL](https://graphql.org/) API interface so you can
 </p>
 
 ### GraphQL Integration Checklist
-- [ ] Core
-- [ ] Core
-- [ ] Core
-- [ ] Core
+- [ ] Core (read)
+- [ ] Services (read)
+- [ ] Groups (read)
+- [ ] Users (read)
+- [ ] Messages (read)
+
+- [ ] Services (update/create)
+- [ ] Services (update/create)
 
 
 ***
