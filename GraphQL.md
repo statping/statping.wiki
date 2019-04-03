@@ -4,6 +4,13 @@ Statping implements the [GraphQL](https://graphql.org/) API interface so you can
 <a href="https://github.com/hunterlong/statping/blob/master/handlers/graphql/schema.graphql">View schema.graphql</a>
 </p>
 
+### GraphQL Integration Checklist
+- [ ] Core
+- [ ] Core
+- [ ] Core
+- [ ] Core
+
+
 ***
 
 ### Example Queries
