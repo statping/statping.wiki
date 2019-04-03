@@ -30,6 +30,8 @@
 
 [[Makefile]]
 
+[[GraphQL]]
+
 [[SSL]]
 
 [[Statping Plugins]]
