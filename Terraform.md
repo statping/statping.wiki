@@ -1,5 +1,6 @@
 <details><summary>Terraform with Statping Docker Image</summary>
 <p>
+
 ```terraform
 provider "docker" {
   host = "tcp://127.0.0.1:2376/"
@@ -15,5 +16,6 @@ resource "docker_image" "statping" {
   name = "statping:latest"
 }
 ```
+
 </p>
 </details>
