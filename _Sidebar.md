@@ -81,3 +81,9 @@ Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterl
 [![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statping.svg)](https://libraries.io/github/hunterlong/statping)
 
 [[Deployment]]
+
+<p align="center">
+<a href="https://www.buymeacoffee.com/hunterlong" target="_blank">
+<img height="55" src="https://img.cjx.io/buy-me-redbull.png" >
+</a>
+</p>
