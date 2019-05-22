@@ -82,6 +82,8 @@ Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterl
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/hunterlong/statping.svg)
 
+![GitHub last commit](https://img.shields.io/github/last-commit/hunterlong/statping.svg)
+
 [[Deployment]]
 
 <p align="center">
