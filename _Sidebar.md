@@ -80,6 +80,8 @@ Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterl
 
 [![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statping.svg)](https://libraries.io/github/hunterlong/statping)
 
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/hunterlong/statping.svg)
+
 [[Deployment]]
 
 <p align="center">
