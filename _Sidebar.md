@@ -60,7 +60,7 @@ Email: `info@statping.com`
 
 Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterlong/statping/builds)
 
-[![GoDoc](https://godoc.org/github.com/golang/gddo?status.svg)](https://godoc.org/github.com/hunterlong/statping)
+[![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/hunterlong/statping)
 
 [![Build Status](https://travis-ci.com/hunterlong/statping.svg?branch=master)](https://travis-ci.com/hunterlong/statping)
 
