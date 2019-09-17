@@ -37,6 +37,7 @@ After=network-online.target
 Type=simple
 Restart=always
 ExecStart=/usr/local/bin/statping
+WorkingDirectory=/usr/local/bin
 
 [Install]
 WantedBy=multi-user.target
