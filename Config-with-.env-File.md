@@ -18,7 +18,7 @@ ADMIN_USER=admin
 ADMIN_PASSWORD=admin
 ADMIN_EMAIL=info@admin.com
 USE_CDN=true
-POSTGRES_SSL=false # enable ssl_mode for postgres (true/false)
+POSTGRES_SSLMODE=false # enable ssl_mode for postgres (true/false)
 DISABLE_LOGS=false # disable logs from appearing and writing to disk
 
 IS_DOCKER=false
