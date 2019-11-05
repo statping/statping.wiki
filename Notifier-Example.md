@@ -165,3 +165,8 @@ func (n *Example) OnUpdatedNotifier(s *Notification) {
 	n.AddQueue(msg)
 }
 ```
+
+# Adding Notifiers
+To add a notifier to the Statping application, simply append your Notifier in the `AttachNotifiers()` function inside of [core/core.go](https://github.com/hunterlong/statping/blob/master/core/core.go).
+
+https://github.com/hunterlong/statping/blob/master/core/core.go#L183
