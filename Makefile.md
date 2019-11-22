@@ -21,7 +21,6 @@ make docker-run
 make docker-dev
 make docker-run-dev
 make databases
-make dep
 make dev-deps
 make clean
 make compress
