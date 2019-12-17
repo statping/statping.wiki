@@ -104,7 +104,7 @@ services:
 
   postgres:
     container_name: postgres
-    image: postgres
+    image: postgres:10
     restart: always
     networks:
       - database
@@ -203,7 +203,7 @@ services:
 
   postgres:
     container_name: postgres
-    image: postgres
+    image: postgres:10
     restart: always
     networks:
       - database
