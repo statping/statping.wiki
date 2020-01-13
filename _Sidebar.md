@@ -14,6 +14,8 @@
 
 [[Mobile App]]
 
+[[Environment Variables]]
+
 # Installation
 
 [[Docker]]
