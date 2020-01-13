@@ -23,4 +23,5 @@ SASS                      - Set the absolute path to the sass binary location
 HTTP_PROXY                - Use a HTTP Proxy for HTTP Requests
 AUTH_USERNAME             - HTTP Basic Authentication username
 AUTH_PASSWORD             - HTTP Basic Authentication password
+BASE_PATH                 - Set the base URL prefix (set to 'monitor' if URL is domain.com/monitor)
 ```
