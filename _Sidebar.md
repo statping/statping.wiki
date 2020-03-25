@@ -100,6 +100,8 @@ Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterl
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/hunterlong/statping.svg)
 
+[SonarCloud](https://sonarcloud.io/dashboard?id=statping_statping)
+
 [[Deployment]]
 
 <p align="center">
