@@ -8,7 +8,7 @@ Choose the correct AMI Image ID based on your AWS region.
 - us-west-2 `ami-007c6990949f5ccee` (Oregon)
 - eu-central-1 `ami-06e252d6d8b0c2f1f` (Frankfurt)
 
-# Upgrading Staping
+# Upgrading Statping
 You can upgrade the Statping executable by running the commands below on your EC2 instance.
 ```
 VERSION=$(curl -s "https://github.com/hunterlong/statping/releases/latest" | grep -o 'tag/[v.0-9]*' | awk -F/ '{print $2}')
