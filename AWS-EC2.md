@@ -11,8 +11,8 @@ Choose the correct AMI Image ID based on your AWS region.
 # Upgrading Statping
 You can upgrade the Statping executable by running the commands below on your EC2 instance.
 ```
-VERSION=$(curl -s "https://github.com/hunterlong/statping/releases/latest" | grep -o 'tag/[v.0-9]*' | awk -F/ '{print $2}')
-wget https://github.com/hunterlong/statping/releases/download/$VERSION/statping-linux-x64.tar.gz
+VERSION=$(curl -s "https://github.com/statping/statping/releases/latest" | grep -o 'tag/[v.0-9]*' | awk -F/ '{print $2}')
+wget https://github.com/statping/statping/releases/download/$VERSION/statping-linux-x64.tar.gz
 tar -xvzf statping-linux-x64.tar.gz
 chmod +x statping
 mv statping /usr/local/bin/statping

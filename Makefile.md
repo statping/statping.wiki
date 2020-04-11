@@ -1,4 +1,4 @@
-Here's a simple list of Makefile commands you can run using `make`. The [Makefile](https://github.com/hunterlong/statping/blob/master/Makefile) may change often, so i'll try to keep this Wiki up-to-date.
+Here's a simple list of Makefile commands you can run using `make`. The [Makefile](https://github.com/statping/statping/blob/master/Makefile) may change often, so i'll try to keep this Wiki up-to-date.
 
 - Ubuntu `apt-get install build-essential`
 - MacOSX `sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer`

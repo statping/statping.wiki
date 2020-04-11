@@ -6,8 +6,8 @@ package notifiers
 import (
 	"errors"
 	"fmt"
-	"github.com/hunterlong/statping/types"
-        "github.com/hunterlong/statping/core/notifier"
+	"github.com/statping/statping/types"
+        "github.com/statping/statping/core/notifier"
 	"time"
 )
 
