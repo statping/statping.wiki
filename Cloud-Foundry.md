@@ -1,5 +1,5 @@
 ### Installation
-For OSX, you can install the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) tool from Brew. 
+For OSX, you can install the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli) tool from Brew.
 ```shell
 brew install cloudfoundry/tap/cf-cli
 ```
@@ -10,7 +10,7 @@ You can include multiple environment variables to the configg file. If you inclu
 applications:
 - name: statping
   docker:
-    image: hunterlong/statping
+    image: statping/statping
   timeout: 180
   env:
     DB_CONN: sqlite / mysql / postgres
@@ -28,7 +28,7 @@ Save this file as `manifest.yml` and then run: `cf push`
 applications:
 - name: statping
   docker:
-    image: hunterlong/statping:((version))
+    image: statping/statping:((version))
   timeout: 180
   env: ((env))
 ```
@@ -38,4 +38,4 @@ Then you can run a command like:
 cf push --var version=v0.80.53 --var env='DB_CONN: sqlite'
 ```
 
-Thank you [@giner](https://github.com/giner) for creating this documentation. 
+Thank you [@giner](https://github.com/giner) for creating this documentation.

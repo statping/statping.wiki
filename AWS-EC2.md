@@ -73,7 +73,7 @@ aws ec2 run-instances \
 Start a Statping server with an SSL cert that will automatically regenerate when it's near expiration time. You'll need to point your domain's A record (IP address) or CNAME (public DNS endpoint) to use this feature.
 
 ```bash
-wget https://raw.githubusercontent.com/hunterlong/statping/master/dev/ec2-ssl.sh
+wget https://raw.githubusercontent.com/statping/statping/master/dev/ec2-ssl.sh
 ```
 
 ```bash

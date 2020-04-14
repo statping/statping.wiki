@@ -70,7 +70,7 @@ Docker: [statping/statping](https://cloud.docker.com/repository/docker/statping/
 
 [![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/statping/statping)
 
-[![Build Status](https://travis-ci.com/statping/statping.svg?branch=master)](https://travis-ci.com/hunterlong/statping)
+[![Build Status](https://travis-ci.com/statping/statping.svg?branch=master)](https://travis-ci.com/statping/statping)
 
 [![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-statping-statup-master)
 
@@ -86,7 +86,7 @@ Docker: [statping/statping](https://cloud.docker.com/repository/docker/statping/
 
 [![Coverage Status](https://coveralls.io/repos/github/statping/statping/badge.svg?branch=master)](https://coveralls.io/github/statping/statping?branch=master)
 
-[![Libraries.io for releases](https://img.shields.io/librariesio/github/statping/statping.svg)](https://libraries.io/github/hunterlong/statping)
+[![Libraries.io for releases](https://img.shields.io/librariesio/github/statping/statping.svg)](https://libraries.io/github/statping/statping)
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping/statping.svg)
 

@@ -70,7 +70,7 @@ services:
 
   statping:
     container_name: statping
-    image: hunterlong/statping:latest
+    image: statping/statping:latest
     restart: always
     networks:
       - internet
@@ -130,20 +130,20 @@ http {
         }
     }
     # HTTPS server
-    
+
     server {
         listen       443;
         server_name  localhost;
-    
+
         ssl                  on;
         ssl_certificate      /my/absolute/directory/for/cert/server.crt;
         ssl_certificate_key  /my/absolute/directory/for/key/server.key;
         ssl_session_timeout  5m;
-    
+
         ssl_protocols  SSLv2 SSLv3 TLSv1;
         ssl_ciphers  ALL:!ADH:!EXPORT56:RC4+RSA:+HIGH:+MEDIUM:+LOW:+SSLv2:+EXP;
         ssl_prefer_server_ciphers   on;
-    
+
         location / {
           proxy_pass          http://localhost:8080;
           proxy_set_header    Host             $host;

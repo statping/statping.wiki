@@ -1,4 +1,4 @@
-This page includes multiple docker-compose.yml setups for you to run. There are many environment variables for additional settings and features, checkout the [Environment Variables Wiki](https://github.com/statping/statping/wiki/Environment-Variables) to see them all. 
+This page includes multiple docker-compose.yml setups for you to run. There are many environment variables for additional settings and features, checkout the [Environment Variables Wiki](https://github.com/statping/statping/wiki/Environment-Variables) to see them all.
 
 ### Database Configurations
   - [SQLite](#basic-sqlite-connection)
@@ -24,7 +24,7 @@ This docker-compose will start Statping on port 8080 and automatically run on a 
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   ports:
     - 8080:8080
@@ -38,7 +38,7 @@ statping:
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   depends_on:
     - mysql
@@ -74,7 +74,7 @@ mysql:
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   ports:
     - 8080:8080
@@ -108,12 +108,12 @@ postgres:
 ```
 
 # Nginx Proxy Pass
-The [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) Docker image will automatically redirect a domain to a specific container. 
+The [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) Docker image will automatically redirect a domain to a specific container.
 
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   volumes:
     - statping_data:/app
@@ -137,7 +137,7 @@ Using the [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) image al
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   volumes:
     - statping_data:/app
@@ -203,7 +203,7 @@ scrape_configs:
 ```yaml
 statping:
   container_name: statping
-  image: hunterlong/statping
+  image: statping/statping
   restart: always
   volumes:
     - statping_data:/app
