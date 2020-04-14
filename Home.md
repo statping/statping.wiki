@@ -3,6 +3,10 @@
 <img width="70%" src="https://img.cjx.io/statuptokenbalance.gif">
 </p>
 
+<p align="center">
+<a href="https://github.com/statping/statping/labels/priority"><img src="https://img.shields.io/github/issues/statping/statping/priority?color=blue&label=priority"></a> <a href="https://github.com/statping/statping/labels/bug"><img src="https://img.shields.io/github/issues/statping/statping/bug?color=red&label=bugs"></a> <a href="https://github.com/statping/statping/labels/feature"><img src="https://img.shields.io/github/issues/statping/statping/feature?color=pink&label=features"></a>
+</p>
+
 # Docker
 View the [Docker Wiki](https://github.com/statping/statping/wiki/Docker) for more information and advanced usage.
 ```sh
@@ -31,3 +35,5 @@ Download the [latest version](https://github.com/statping/statping/releases/late
 
 # EC2
 // exploring new methods for the AMI image. 
+
+# Development
