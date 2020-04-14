@@ -36,14 +36,6 @@
 
 [[Cloud Foundry]]
 
-# Notifiers
-
-[[SMTP Emailing]]
-
-[[Webhooks]]
-
-[[Shell Command]]
-
 # Extras
 
 [[Makefile]]
@@ -74,31 +66,31 @@ Email: `info@statping.com`
 
 # Badges
 
-Docker: [hunterlong/statping](https://cloud.docker.com/repository/docker/hunterlong/statping/builds)
+Docker: [statping/statping](https://cloud.docker.com/repository/docker/statping/statping/builds)
 
 [![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/statping/statping)
 
-[![Build Status](https://travis-ci.com/hunterlong/statping.svg?branch=master)](https://travis-ci.com/hunterlong/statping)
+[![Build Status](https://travis-ci.com/statping/statping.svg?branch=master)](https://travis-ci.com/hunterlong/statping)
 
-[![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-hunterlong-statup-master)
+[![codebeat badge](https://codebeat.co/badges/06b4fa61-8c08-44d3-841b-7f94fd0f4c2f)](https://codebeat.co/projects/github-com-statping-statup-master)
 
-[![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/hunterlong/statping/maintainability)
+[![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/statping/statping/maintainability)
 
 [![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/statping/statping.svg)](https://sourcegraph.com/github.com/statping/statping)
 
-[![GitHub release](https://img.shields.io/github/release/hunterlong/statping.svg)](https://github.com/statping/statping/releases/latest)
+[![GitHub release](https://img.shields.io/github/release/statping/statping.svg)](https://github.com/statping/statping/releases/latest)
 
-[![Docker Build Status](https://img.shields.io/docker/build/hunterlong/statping.svg)](https://hub.docker.com/r/hunterlong/statping/builds/)
+[![Docker Build Status](https://img.shields.io/docker/build/statping/statping.svg)](https://hub.docker.com/r/statping/statping/builds/)
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/statping/statping)](https://goreportcard.com/report/github.com/statping/statping)
 
-[![Coverage Status](https://coveralls.io/repos/github/hunterlong/statping/badge.svg?branch=master)](https://coveralls.io/github/hunterlong/statping?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/statping/statping/badge.svg?branch=master)](https://coveralls.io/github/statping/statping?branch=master)
 
-[![Libraries.io for releases](https://img.shields.io/librariesio/github/hunterlong/statping.svg)](https://libraries.io/github/hunterlong/statping)
+[![Libraries.io for releases](https://img.shields.io/librariesio/github/statping/statping.svg)](https://libraries.io/github/hunterlong/statping)
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/hunterlong/statping.svg)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping/statping.svg)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/hunterlong/statping.svg)
+![GitHub last commit](https://img.shields.io/github/last-commit/statping/statping.svg)
 
 [SonarCloud](https://sonarcloud.io/dashboard?id=statping_statping)
 
