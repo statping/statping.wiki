@@ -44,8 +44,6 @@
 
 [[SSL]]
 
-[[Statping Plugins]]
-
 [[Config with .env File]]
 
 [[config.yml]]
