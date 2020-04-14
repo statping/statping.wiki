@@ -1,5 +1,3 @@
-Statping is a great Status Page that can be deployed with 0 effort.
-
 # 3 Different Databases
 You can use MySQL, Postgres, or SQLite as a database for your Statping status page. The server will automatically upgrade your database tables depending on which database you have.
 
