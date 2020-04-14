@@ -2,6 +2,9 @@ Statping is easily ran on Docker with the light weight Alpine linux image. View 
 
 [![](https://images.microbadger.com/badges/image/statping/statping.svg)](https://microbadger.com/images/statping/statping) [![Docker Pulls](https://img.shields.io/docker/pulls/statping/statping.svg)](https://hub.docker.com/r/statping/statping/builds/)
 
+# Volume Mount
+- `/app` - Working directory in container. This directory will hold all configs, logs, assets, and sqlite database.
+
 # Latest Docker Image
 The `latest` Docker image uses Alpine Linux to keep it ultra small.
 ```bash
