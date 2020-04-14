@@ -8,6 +8,8 @@
 
 [[API]]
 
+[[Environment Variables]]
+
 [[Testing]]
 
 [[Badges]]
@@ -15,8 +17,6 @@
 [[Contributing]]
 
 [[Mobile App]]
-
-[[Environment Variables]]
 
 <p align="center"><a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a></p>
 
