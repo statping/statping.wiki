@@ -14,6 +14,10 @@ If you are using [snap](https://snapcraft.io/statping), you can simply run this 
 sudo snap install statping
 ```
 
+<a href="https://snapcraft.io/statping">
+<img alt="statping" src="https://snapcraft.io/statping/badge.svg" />
+</a>
+
 # Compiling SCSS for Custom Theme
 Statping requires `sass` to be installed to the local machine to compile SCSS into CSS if you want to use the Custom Theme features. 
 
