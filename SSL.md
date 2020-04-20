@@ -90,7 +90,7 @@ networks:
 ```
 
 ## NGINX
-If you already have a NGINX web server running, you just have to add a proxy pass and your SSL certs to the nginx config or as a vhost. By default Statping runs on port 8080, you can change this port by starting server with `statping -ip 127.0.0.1 -port 9595`.
+If you already have a NGINX web server running, you just have to add a proxy pass and your SSL certs to the nginx config or as a vhost. By default Statping runs on port 8080, you can change this port by starting server with `statping --ip 127.0.0.1 --port 9595`.
 
 - Replace `/my/absolute/directory/for/cert/server.crt` with SSL certificate file.
 - Replace `/my/absolute/directory/for/key/server.key` with SSL key file.

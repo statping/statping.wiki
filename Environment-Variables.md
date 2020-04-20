@@ -1,8 +1,8 @@
 This page will list all environment variables that could be passed into Statping.
 
 ### Statping Server
-- `PORT`                      - Set the outgoing port for the HTTP server (or use -port, default: 8080)
-- `IP`                        - Bind a specific IP address to the HTTP server (or use -ip)
+- `PORT`                      - Set the outgoing port for the HTTP server (or use --port, default: 8080)
+- `IP`                        - Bind a specific IP address to the HTTP server (or use --ip)
 - `VERBOSE`                   - Display more logs in verbose mode. (1 - 4)
 - `STATPING_DIR`              - Set a absolute path for the root path of Statping server (logs, assets, SQL db)
 - `DISABLE_LOGS`              - Disable viewing and writing to the log file (default is false)
