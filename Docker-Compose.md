@@ -10,6 +10,7 @@ This page includes multiple docker-compose.yml setups for you to run. There are 
   - [MySQL](#mysql-connection)
   - [Postgres](#postgres)
 ### Web Serving
+  - [Traefik](#traefik)
   - [Nginx as proxy pass](#nginx-proxy-pass)
   - [Nginx with LetEncrypt SSL](#nginx-proxy-pass-with-ssl-letencrypt)
 ### Metrics
