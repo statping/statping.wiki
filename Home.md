@@ -4,6 +4,7 @@
 </p>
 
 <p align="center">
+<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/statping/statping"> 
 <a href="https://github.com/statping/statping/labels/priority"><img src="https://img.shields.io/github/issues/statping/statping/priority?color=blue&label=priority"></a> <a href="https://github.com/statping/statping/labels/bug"><img src="https://img.shields.io/github/issues/statping/statping/bug?color=red&label=bugs"></a> <a href="https://github.com/statping/statping/labels/feature"><img src="https://img.shields.io/github/issues/statping/statping/feature?color=pink&label=features"></a>
 </p>
 
