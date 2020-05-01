@@ -64,7 +64,9 @@ Email: `info@statping.com`
 
 # Badges
 
-Docker: [statping/statping](https://cloud.docker.com/repository/docker/statping/statping/builds)
+![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/statping?style=social)
+
+![Docker Image Size (tag)](https://img.shields.io/docker/image-size/statping/statping/latest)
 
 [![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/statping/statping)
 
