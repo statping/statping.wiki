@@ -38,6 +38,8 @@
 
 # Extras
 
+[[Development]]
+
 [[Makefile]]
 
 [[GraphQL]]
@@ -93,8 +95,6 @@ Email: `info@statping.com`
 ![GitHub last commit](https://img.shields.io/github/last-commit/statping/statping.svg)
 
 [SonarCloud](https://sonarcloud.io/dashboard?id=statping_statping)
-
-[[Deployment]]
 
 <p align="center">
 <a href="https://www.buymeacoffee.com/hunterlong" target="_blank">
