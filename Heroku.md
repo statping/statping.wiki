@@ -7,6 +7,7 @@ git clone https://github.com/statping/statping.git
 cd statping
 heroku login
 heroku create APP_NAME
+heroku container:login
 heroku container:push -a APP_NAME web
 heroku container:release -a APP_NAME web
 ```
