@@ -1,4 +1,6 @@
-You can now deploy your Statping instance on a free Heroku container.  Follow the steps below to deploy the Statping Docker image so you will have all the great features including SASS and all the notifiers without any setup. 
+You can now deploy your Statping instance on a free Heroku container.  Follow the steps below to deploy the Statping Docker image so you will have all the great features including SASS and all the notifiers without any setup.
+
+(Install the Heroku CLI)[https://devcenter.heroku.com/articles/heroku-cli#download-and-install]
 
 ```bash
 git clone https://github.com/statping/statping.git
