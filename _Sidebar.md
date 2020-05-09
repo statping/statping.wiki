@@ -8,7 +8,7 @@
 
 [[Bulk Import Services]]
 
-[[API]]
+[API](http://docs.statping.com)
 
 [[Environment Variables]]
 
