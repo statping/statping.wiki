@@ -40,6 +40,6 @@ This page will list all environment variables that could be passed into Statping
 - `DESCRIPTION`               - Set a description for the Statping status page
 - `DOMAIN`                    - Set a URL for the Statping status page
 - `ADMIN_USER`                - Username for administrator account (default: admin)
-- `ADMIN_PASS`                - Password for administrator account (default: admin)
+- `ADMIN_PASSWORD`            - Password for administrator account (default: admin)
 - `API_SECRET`                - Set a custom API Secret for API Authentication
 - `SAMPLE_DATA`               - Insert sample services, groups and more (default: true)
