@@ -96,7 +96,7 @@ Email: `info@statping.com`
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/statping/statping.svg)
 
-[SonarCloud](https://sonarcloud.io/dashboard?id=statping_statping)
+[![codebeat badge](https://codebeat.co/badges/bdc473b6-925d-4cca-81fc-fd040d810561)](https://codebeat.co/projects/github-com-statping-statping-master)
 
 <p align="center">
 <a href="https://www.buymeacoffee.com/hunterlong" target="_blank">
