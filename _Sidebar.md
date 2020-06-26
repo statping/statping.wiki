@@ -2,6 +2,8 @@
 
 [[Features]]
 
+[[Paid Hosting]]
+
 [[Types of Monitoring]]
 
 [[Notifiers]]
