@@ -168,7 +168,7 @@ nginx:
   environment:
     DEFAULT_HOST: demo.statping.com
   labels:
-    - "com.github.jrcs.letsencrypt_nginx_proxy_companion.nginx_proxy"
+    - "com.github.jrcs.letsencrypt_nginx_proxy_companion.nginx_proxy=true"
 
 nginx-ssl:
   container_name: nginx-ssl
