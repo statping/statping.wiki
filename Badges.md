@@ -10,14 +10,14 @@ https://img.shields.io/badge/dynamic/json?url=<URL>&label=<LABEL>&query=<$.DATA.
 ## Examples
 
 #### Service Uptime Percent
-<img src="https://img.shields.io/badge/dynamic/json?color=blue&label=%20Statping%20Uptime&query=%24.online_24_hours&url=https%3A%2F%2Fdemo.statping.com%2Fapi%2Fservices%2F2&suffix=%">
+<img src="https://img.shields.io/badge/dynamic/json?color=blue&label=%20Statping%20Uptime&query=%24.online_24_hours&url=https%3A%2F%2Fdemo.statping.com%2Fapi%2Fservices%2F1&suffix=%">
 
-- URL: [https://demo.statping.com/api/services/2](https://demo.statping.com/api/services/2)
+- URL: [https://demo.statping.com/api/services/1](https://demo.statping.com/api/services/1)
 - JSON Path: `$.online_24_hours`
 - Suffix: `%`
 
 ```
-https://img.shields.io/badge/dynamic/json?color=blue&label=%20Statping%20Uptime&query=%24.online_24_hours&url=https%3A%2F%2Fdemo.statping.com%2Fapi%2Fservices%2F2&suffix=%
+https://img.shields.io/badge/dynamic/json?color=blue&label=%20Statping%20Uptime&query=%24.online_24_hours&url=https%3A%2F%2Fdemo.statping.com%2Fapi%2Fservices%2F1&suffix=%
 ```
 
 #### Count Services
