@@ -1,5 +1,3 @@
-Statping includes a couple of useful commands.
-
 # `statping`
 Running `statping` would any environment variables, parameters or flags added will start the server on `localhost:8080`.
 
