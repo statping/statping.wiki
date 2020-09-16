@@ -51,6 +51,8 @@ With LetsEncrypt enabled, Statping will run through the SSL process and create t
 - `SASS`                      - Set the absolute path to the [sass](https://sass-lang.com/) binary location (find with `which sass`)
 - `USE_ASSETS`                - Automatically use assets from 'assets folder' (true/false)
 
+> If you have issues with Statping not loading frontend files, delete the assets folder and reboot.
+
 ### Automatic Fills
 - `NAME`                      - Set a name for the Statping status page
 - `DESCRIPTION`               - Set a description for the Statping status page
