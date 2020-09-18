@@ -8,7 +8,7 @@
 
 [[Notifiers]]
 
-[[Issues]]
+[[Issues and Solutions]]
 
 [[Bulk Import Services]]
 
