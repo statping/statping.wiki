@@ -12,7 +12,7 @@
 
 [[Bulk Import Services]]
 
-[API](http://docs.statping.com)
+[API](https://documenter.getpostman.com/view/1898229/SzmfXwi4)
 
 [[Environment Variables]]
 
