@@ -8,6 +8,8 @@
 
 [[Notifiers]]
 
+[[Issues]]
+
 [[Bulk Import Services]]
 
 [API](http://docs.statping.com)
