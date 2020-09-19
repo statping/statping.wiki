@@ -18,3 +18,8 @@ If you notice a database error during migration, you can reset your Statping ins
 - Delete `assets` folder if you have one.
 - Delete and Recreate MySQL, Postgres database, or delete `statping.db`.
 - Import previous data by running: `statping import backup.json` (replace backup.json with your exported filename)
+
+## Deleting Old Records
+
+- `DELETE FROM hits WHERE created_at < '2020-02-21 00:00:00';` // Delete hits older than
+- `DELETE FROM failures WHERE created_at < '2020-02-21 00:00:00';` // Delete failures older than
