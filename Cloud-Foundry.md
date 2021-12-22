@@ -1,5 +1,5 @@
 ### Installation
-For OSX, you can install the [Cloud Foundry CLI](https://linkify.me/ZDKvJm5) tool from Brew.
+For OSX, you can install the [Cloud Foundry CLI](https://github.com/statping/statping/releases/latest) tool from Brew.
 ```shell
 brew install cloudfoundry/tap/cf-cli
 ```
